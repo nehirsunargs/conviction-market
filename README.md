@@ -1,4 +1,4 @@
-# ⚡ Conviction Market
+# Conviction Market
 
 > Stake your belief, not just your bet.
 
@@ -6,9 +6,9 @@
 
 Conviction Market is a next-generation prediction market built on Solana where users don't just pick YES/NO — they express **how confident** they are. Instead of binary shares, users submit:
 
-- 📊 **Probability** (1–99%) — their estimated likelihood of an outcome
-- 💰 **Stake** — SOL backing their belief
-- 🔥 **Conviction** (1–10) — how strongly they believe it
+- **Probability** (1–99%) — their estimated likelihood of an outcome
+- **Stake** — SOL backing their belief
+- **Conviction** (1–10) — how strongly they believe it
 
 The market aggregates all positions into a single conviction-weighted probability:
 ```
