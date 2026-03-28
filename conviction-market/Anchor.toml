@@ -1,0 +1,23 @@
+[toolchain]
+package_manager = "yarn"
+solana_version = "2.1.0"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+conviction_market = "BPkCAwTEsg3GQ44RATkiZLWx5GT7kqsw2zuBiY4UuWcr"
+
+[programs.localnet]
+conviction_market = "BPkCAwTEsg3GQ44RATkiZLWx5GT7kqsw2zuBiY4UuWcr"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "/Users/nehirsunar/.config/solana/devnet.json"
+
+[scripts]
+test = "yarn run mocha -t 1000000 tests/"
