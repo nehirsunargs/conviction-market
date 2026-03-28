@@ -80,6 +80,10 @@ Markets are currently resolved by the market creator. The resolution time is set
 - **Switchboard** — oracle infrastructure (integration ready)
 - **DFlow/Kalshi** — prediction market data feeds
 
+## Demo
+
+[Watch the demo video](https://www.loom.com/share/2fee313d6f39496db0ee87277eb5d7d6)
+
 ## Setup Instructions
 
 ### Prerequisites
